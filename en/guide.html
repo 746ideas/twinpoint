@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark">
+<title>Twinpoint Guide</title>
+<meta name="description" content="How to set up Twinpoint on the Mac, connect an iPhone or iPad, and use the sound, the camera and the clipboard.">
+<link rel="alternate" hreflang="ru" href="https://746ideas.github.io/twinpoint/ru/guide.html">
+<link rel="alternate" hreflang="en" href="https://746ideas.github.io/twinpoint/en/guide.html">
+<link rel="alternate" hreflang="es" href="https://746ideas.github.io/twinpoint/es/guide.html">
+<link rel="alternate" hreflang="de" href="https://746ideas.github.io/twinpoint/de/guide.html">
+<link rel="alternate" hreflang="fr" href="https://746ideas.github.io/twinpoint/fr/guide.html">
+<link rel="alternate" hreflang="pt-BR" href="https://746ideas.github.io/twinpoint/pt-BR/guide.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://746ideas.github.io/twinpoint/zh-Hans/guide.html">
+<link rel="alternate" hreflang="ja" href="https://746ideas.github.io/twinpoint/ja/guide.html">
+<link rel="alternate" hreflang="ko" href="https://746ideas.github.io/twinpoint/ko/guide.html">
+<link rel="alternate" hreflang="x-default" href="https://746ideas.github.io/twinpoint/guide.html">
+<link rel="icon" href="../img/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../site.css">
+</head>
+<body>
+<header class="nav"><div class="container nav__row">
+  <a class="mark" href="index.html"><img src="../img/icon.svg" width="32" height="32" alt="">Twinpoint</a>
+  <nav aria-label="Pages"><a href="guide.html" aria-current="page">Guide</a><a href="privacy.html">Privacy</a></nav>
+  <details class="lang">
+    <summary aria-label="Language: English">English</summary>
+    <ul>
+      <li><a href="../ru/guide.html" hreflang="ru" lang="ru">Русский</a></li>
+      <li><a href="../en/guide.html" hreflang="en" lang="en" aria-current="true">English</a></li>
+      <li><a href="../es/guide.html" hreflang="es" lang="es">Español</a></li>
+      <li><a href="../de/guide.html" hreflang="de" lang="de">Deutsch</a></li>
+      <li><a href="../fr/guide.html" hreflang="fr" lang="fr">Français</a></li>
+      <li><a href="../pt-BR/guide.html" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a></li>
+      <li><a href="../zh-Hans/guide.html" hreflang="zh-Hans" lang="zh-Hans">简体中文</a></li>
+      <li><a href="../ja/guide.html" hreflang="ja" lang="ja">日本語</a></li>
+      <li><a href="../ko/guide.html" hreflang="ko" lang="ko">한국어</a></li>
+    </ul>
+  </details>
+</div></header>
+
+<main class="container doc">
+  <nav class="toc" aria-label="Contents">
+    <a href="#mac">Set up the Mac</a>
+    <a href="#connect">Connect the device</a>
+    <a href="#gestures">Gestures</a>
+    <a href="#sound">Sound</a>
+    <a href="#camera">Camera and microphone</a>
+    <a href="#clipboard">Clipboard</a>
+    <a href="#trouble">If something does not work</a>
+    <a href="#remove">Remove access</a>
+  </nav>
+
+  <article class="prose">
+    <h1 class="display-s">Guide</h1>
+    <p class="lead">You need a Mac with macOS 26, an iPhone or iPad with iOS 26 or iPadOS 26, and one Wi‑Fi network for both.</p>
+
+    <section id="mac">
+      <h2>Set up the Mac</h2>
+      <ol>
+        <li>Move Twinpoint to the Applications folder and open it. Its icon appears in the menu bar. The file for the Mac will soon be on the <a href="index.html">main page</a>.</li>
+        <li>Click the icon. In “Permissions Needed”, click “Allow…” next to “Screen Recording”. Twinpoint shows the Mac screen on the device.</li>
+        <li>Restart Twinpoint if macOS asks you.</li>
+        <li>Click “Allow…” next to “Mouse and Keyboard”. Without this permission you see the screen, but you cannot control it.</li>
+      </ol>
+      <p>When everything is ready, the menu shows “Ready to connect”.</p>
+      <p>The permission “Text Fields” is optional. With it, the keyboard on the device opens when you tap a field.</p>
+    </section>
+
+    <section id="connect">
+      <h2>Connect the device</h2>
+      <ol>
+        <li>Open Twinpoint on the iPhone or iPad and allow access to the local network.</li>
+        <li>On the Mac, click “Connect Device…”. A QR code appears.</li>
+        <li>On the device, select your Mac and scan the code. You can also enter the code by hand.</li>
+      </ol>
+      <p class="warn"><strong>Do not show the code to other people.</strong> It gives full access to your Mac.</p>
+      <p>You do this one time. After that, just select the Mac in the list.</p>
+      <div class="pair">
+        <figure><img class="screen" src="img/list.jpg" width="760" height="1652" alt="The list “My Macs” on an iPhone" loading="lazy"><figcaption>A new Mac has a “+” sign.</figcaption></figure>
+        <figure><img class="screen" src="img/pair.jpg" width="900" height="970" alt="The pairing screen with a field for the code" loading="lazy"><figcaption>You can enter the code by hand.</figcaption></figure>
+      </div>
+    </section>
+
+    <section id="gestures">
+      <h2>Gestures</h2>
+      <table>
+        <thead><tr><th scope="col">Gesture</th><th scope="col">What the Mac does</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">Touch</th><td>Clicks the left mouse button</td></tr>
+          <tr><th scope="row">Tap with two fingers</th><td>Clicks the right mouse button</td></tr>
+          <tr><th scope="row">Touch and hold, then move</th><td>Drags</td></tr>
+          <tr><th scope="row">Move two fingers</th><td>Scrolls</td></tr>
+          <tr><th scope="row">Pinch</th><td>Changes the size of the picture on the device</td></tr>
+          <tr><th scope="row">Swipe with three fingers</th><td>Switches the desktop space</td></tr>
+        </tbody>
+      </table>
+      <p>Select the cursor mode in the session menu:</p>
+      <ul>
+        <li><strong>Touch and Trackpad.</strong> A touch far from the cursor moves it to your finger. Near the cursor, your finger moves it.</li>
+        <li><strong>Touch.</strong> The Mac clicks where your finger is.</li>
+        <li><strong>Trackpad.</strong> Your finger moves the cursor from any place on the screen.</li>
+      </ul>
+      <figure class="phone"><img class="screen" src="img/menu.jpg" width="760" height="1652" alt="The session menu with three cursor modes" loading="lazy"><figcaption>The button with three dots opens the menu.</figcaption></figure>
+    </section>
+
+    <section id="sound">
+      <h2>Sound</h2>
+      <p>During a session, the sound of the Mac plays on the device, and the Mac is silent. After the session, the sound returns to the Mac.</p>
+      <p>In the first session, macOS asks about audio recording. Allow it. If you do not, there is no sound.</p>
+      <p>To keep the sound on the Mac, turn off “Mac Sound on This Device” in the session menu.</p>
+    </section>
+
+    <section id="camera">
+      <h2>Camera and microphone</h2>
+      <ol>
+        <li>In the Twinpoint menu on the Mac, click “Install…” next to “Twinpoint Camera”. Then allow the camera in the settings: “General”, “Login Items &amp; Extensions”, “Camera Extensions”.</li>
+        <li>Click “Install…” next to “Twinpoint Microphone”. macOS asks for an administrator password, and the sound stops for a few seconds.</li>
+        <li>Connect to the Mac from the device.</li>
+        <li>Select “Twinpoint” as the camera or microphone in an app on the Mac.</li>
+      </ol>
+      <p>The first time, the device asks for your permission. While it sends, the screen shows a badge with the button “Turn Off”.</p>
+      <figure><img class="screen" src="img/ask-top.jpg" width="900" height="641" alt="A question: send the camera and microphone to MacBook Pro? The buttons “Not Now” and “Allow”" loading="lazy"><figcaption>Without the answer “Allow”, the Mac gets nothing.</figcaption></figure>
+    </section>
+
+    <section id="clipboard">
+      <h2>Clipboard</h2>
+      <p><strong>From the Mac to the device.</strong> Copy text or a picture on the Mac during a session, and it appears in the clipboard of the device.</p>
+      <p><strong>From the device to the Mac.</strong> Copy on the device, return to the session, tap a text field and tap the button “Paste”.</p>
+      <figure><img class="screen" src="img/toolbar.jpg" width="1000" height="282" alt="The session toolbar with the Mac keys" loading="lazy"><figcaption>“Paste” is the second from the left in the top row.</figcaption></figure>
+      <p>Files do not transfer. To keep the clipboard of the Mac off the device, turn off “Mac Clipboard on This Device” in the session menu.</p>
+    </section>
+
+    <section id="trouble">
+      <h2>If something does not work</h2>
+      <h3>The Mac does not appear in the list</h3>
+      <ul>
+        <li>Check that Twinpoint is open on the Mac.</li>
+        <li>Connect both devices to the same Wi‑Fi network. A guest network can keep them apart.</li>
+        <li>On the device, open “Settings”, find Twinpoint and turn on “Local Network”.</li>
+      </ul>
+      <h3>The screen is visible, but the Mac does not obey</h3>
+      <p>Open the Twinpoint menu on the Mac and allow “Mouse and Keyboard”.</p>
+      <h3>The code expired</h3>
+      <p>A code is valid for 2 minutes. Click “Show New Code” on the Mac.</p>
+      <h3>The session toolbar is hidden</h3>
+      <p>Tap the corner where the arrow was. The toolbar returns, and its menu has “Disconnect”.</p>
+    </section>
+
+    <section id="remove">
+      <h2>Remove access</h2>
+      <p>On the Mac, open the Twinpoint menu and click “Forget…” next to the device. The device then needs a new code to connect.</p>
+      <p>Still a problem? Write to <a href="mailto:madiyar.orazaly@gmail.com">madiyar.orazaly@gmail.com</a>.</p>
+    </section>
+  </article>
+</main>
+
+<footer class="foot"><div class="container foot__row">
+  <p>Twinpoint</p>
+  <nav aria-label="Links at the bottom"><a href="index.html">Home</a><a href="guide.html">Guide</a><a href="privacy.html">Privacy</a><a href="mailto:madiyar.orazaly@gmail.com">Email us</a></nav>
+</div></footer>
+</body>
+</html>

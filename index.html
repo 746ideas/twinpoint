@@ -1,140 +1,46 @@
 <!doctype html>
-<html lang="ru">
+<html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="color-scheme" content="dark">
-<title>Twinpoint: управляй Mac с iPhone и iPad</title>
-<meta name="description" content="Twinpoint показывает экран Mac на iPhone и iPad и передает касания, звук, камеру и буфер обмена по локальной сети.">
+<title>Twinpoint: control your Mac from an iPhone and iPad</title>
+<meta name="description" content="Twinpoint shows the Mac screen on an iPhone and iPad and sends touches, sound, the camera and the clipboard in the local network.">
+<link rel="alternate" hreflang="ru" href="https://746ideas.github.io/twinpoint/ru/">
+<link rel="alternate" hreflang="en" href="https://746ideas.github.io/twinpoint/en/">
+<link rel="alternate" hreflang="es" href="https://746ideas.github.io/twinpoint/es/">
+<link rel="alternate" hreflang="de" href="https://746ideas.github.io/twinpoint/de/">
+<link rel="alternate" hreflang="fr" href="https://746ideas.github.io/twinpoint/fr/">
+<link rel="alternate" hreflang="pt-BR" href="https://746ideas.github.io/twinpoint/pt-BR/">
+<link rel="alternate" hreflang="zh-Hans" href="https://746ideas.github.io/twinpoint/zh-Hans/">
+<link rel="alternate" hreflang="ja" href="https://746ideas.github.io/twinpoint/ja/">
+<link rel="alternate" hreflang="ko" href="https://746ideas.github.io/twinpoint/ko/">
+<link rel="alternate" hreflang="x-default" href="https://746ideas.github.io/twinpoint/">
 <link rel="icon" href="img/icon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="site.css">
+<script>
+// Opens the page in the first language of the browser that the site has.
+const folders = ["ru", "en", "es", "de", "fr", "pt-BR", "zh-Hans", "ja", "ko"];
+const codes = (navigator.languages || [navigator.language]).map((tag) => tag.split("-")[0].toLowerCase());
+const folder = codes.map((code) => folders.find((name) => name.split("-")[0] === code)).find(Boolean) || "en";
+location.replace(`${folder}/${location.hash}`);
+</script>
 </head>
 <body>
-<header class="nav"><div class="container nav__row">
-  <a class="mark" href="index.html" aria-current="page"><img src="img/icon.svg" width="32" height="32" alt="">Twinpoint</a>
-  <nav aria-label="Страницы"><a href="guide.html">Инструкция</a><a href="privacy.html">Конфиденциальность</a></nav>
-</div></header>
-
-<main>
-  <section class="container hero">
-    <div class="hero__text">
-      <h1>Управляй Mac с&nbsp;iPhone и&nbsp;iPad</h1>
-      <div>
-        <p class="lead">Экран, мышь, клавиатура и звук по твоей сети Wi‑Fi.</p>
-        <div class="actions">
-          <a class="btn btn--primary" href="guide.html">Как подключить</a>
-          <button class="btn btn--ghost" type="button" disabled>Для Mac: скоро</button>
-        </div>
-      </div>
-    </div>
-    <img class="screen" src="img/session-wide.jpg" width="2400" height="1104" alt="Сеанс на iPhone: в центре экран Mac с двумя окнами, по бокам клавиши Mac" fetchpriority="high">
-  </section>
-
-  <section class="section">
-    <div class="container"><h2>Весь Mac у тебя в руке</h2></div>
-    <div class="shots" role="region" aria-label="Экраны Twinpoint на iPhone" tabindex="0">
-      <figure>
-        <img class="screen" src="img/list.jpg" width="760" height="1652" alt="Список «Мои Mac»: MacBook Pro готов к подключению, Mac mini не в сети, iMac найден в сети" loading="lazy">
-        <figcaption><strong>Все твои Mac</strong> Видно, какой из них в сети.</figcaption>
-      </figure>
-      <figure>
-        <img class="screen" src="img/keys.jpg" width="760" height="1652" alt="Сеанс с открытой клавиатурой iPhone и клавишами Mac над ней" loading="lazy">
-        <figcaption><strong>Клавиатура</strong> С клавишами ⌘, ⌥, стрелками и Spotlight.</figcaption>
-      </figure>
-      <figure>
-        <img class="screen" src="img/menu.jpg" width="760" height="1652" alt="Меню сеанса: режим курсора, качество, звук, буфер обмена, камера" loading="lazy">
-        <figcaption><strong>Меню сеанса</strong> Курсор, качество, звук и буфер.</figcaption>
-      </figure>
-      <figure>
-        <img class="screen" src="img/ask.jpg" width="760" height="1652" alt="Вопрос на iPhone: передавать камеру и микрофон на MacBook Pro? Кнопки «Не сейчас» и «Разрешить»" loading="lazy">
-        <figcaption><strong>Камера и микрофон</strong> Включатся, только если ты разрешишь.</figcaption>
-      </figure>
-    </div>
-  </section>
-
-  <section class="section section--l">
-    <div class="container">
-      <div class="head-split">
-        <h2>На iPad еще просторнее</h2>
-        <p class="lead">Все клавиши в одну строку, экран Mac почти во всю ширину.</p>
-      </div>
-      <figure class="wide">
-        <img class="screen" src="img/ipad.jpg" width="2266" height="1488" alt="Сеанс на iPad: экран Mac с двумя окнами и строка клавиш под ним" loading="lazy">
-        <figcaption>На всех снимках учебный экран Mac.</figcaption>
-      </figure>
-    </div>
-  </section>
-
-  <section class="section">
-    <div class="container">
-      <h2>Три способа вести курсор</h2>
-      <dl class="modes">
-        <div><dt>Касание и тачпад</dt><dd>Далеко от курсора он прыгает к пальцу. Рядом палец ведет его точно.</dd></div>
-        <div><dt>Касание</dt><dd>Mac нажимает там, где палец.</dd></div>
-        <div><dt>Тачпад</dt><dd>Палец двигает курсор, как на MacBook.</dd></div>
-      </dl>
-    </div>
-  </section>
-
-  <section class="section band">
-    <div class="container split">
-      <img class="screen screen--cut" src="img/live.jpg" width="900" height="1209" alt="Значок «Микрофон включен» с кнопкой «Выключить» над экраном Mac" loading="lazy">
-      <div>
-        <h2>Не только экран</h2>
-        <dl class="rows">
-          <div><dt>Звук</dt><dd>Играет на устройстве, а Mac молчит.</dd></div>
-          <div><dt>Камера</dt><dd>Выбери «Twinpoint» в программе для звонков на Mac.</dd></div>
-          <div><dt>Микрофон</dt><dd>Пока он включен, на экране есть кнопка «Выключить».</dd></div>
-          <div><dt>Буфер обмена</dt><dd>Текст и картинки в обе стороны, без файлов.</dd></div>
-        </dl>
-      </div>
-    </div>
-  </section>
-
-  <section class="section">
-    <div class="container">
-      <h2 class="statement">Данные остаются в твоей сети</h2>
-      <ul class="facts">
-        <li>Нет наших серверов, аккаунтов и аналитики.</li>
-        <li>Соединение зашифровано по TLS 1.3.</li>
-        <li><a href="privacy.html">Политика конфиденциальности</a></li>
-      </ul>
-    </div>
-  </section>
-
-  <section class="section section--l">
-    <div class="container split split--flip">
-      <div>
-        <h2>Подключи один раз</h2>
-        <ol class="steps">
-          <li><h3>Открой Twinpoint на Mac</h3><p>Выдай права на запись экрана и на управление.</p></li>
-          <li><h3>Открой Twinpoint на устройстве</h3><p>Оно само найдет Mac в той же сети.</p></li>
-          <li><h3>Отсканируй код с экрана Mac</h3><p>Или введи его вручную. Потом код не нужен.</p></li>
-        </ol>
-      </div>
-      <img class="screen screen--cut" src="img/pair.jpg" width="900" height="970" alt="Экран подключения на iPhone: поле для кода с экрана Mac" loading="lazy">
-    </div>
-  </section>
-
-  <section class="section">
-    <div class="container get">
-      <img src="img/icon.svg" width="240" height="240" alt="Значок Twinpoint" loading="lazy">
-      <div>
-        <h2>Скоро в App Store</h2>
-        <p class="lead">Нужны две части: одна на Mac, другая на устройстве.</p>
-        <dl class="needs">
-          <div><dt>Mac</dt><dd>macOS 26 или новее</dd></div>
-          <div><dt>iPhone</dt><dd>iOS 26 или новее</dd></div>
-          <div><dt>iPad</dt><dd>iPadOS 26 или новее</dd></div>
-        </dl>
-      </div>
-    </div>
-  </section>
+<main class="container choose">
+  <img src="img/icon.svg" width="96" height="96" alt="">
+  <h1>Twinpoint</h1>
+  <ul>
+      <li><a href="ru/index.html" hreflang="ru" lang="ru">Русский</a></li>
+      <li><a href="en/index.html" hreflang="en" lang="en">English</a></li>
+      <li><a href="es/index.html" hreflang="es" lang="es">Español</a></li>
+      <li><a href="de/index.html" hreflang="de" lang="de">Deutsch</a></li>
+      <li><a href="fr/index.html" hreflang="fr" lang="fr">Français</a></li>
+      <li><a href="pt-BR/index.html" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a></li>
+      <li><a href="zh-Hans/index.html" hreflang="zh-Hans" lang="zh-Hans">简体中文</a></li>
+      <li><a href="ja/index.html" hreflang="ja" lang="ja">日本語</a></li>
+      <li><a href="ko/index.html" hreflang="ko" lang="ko">한국어</a></li>
+  </ul>
 </main>
-
-<footer class="foot"><div class="container foot__row">
-  <p>Twinpoint</p>
-  <nav aria-label="Ссылки внизу"><a href="guide.html">Инструкция</a><a href="privacy.html">Конфиденциальность</a><a href="mailto:madiyar.orazaly@gmail.com">Написать</a></nav>
-</div></footer>
 </body>
 </html>

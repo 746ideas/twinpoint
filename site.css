@@ -2,7 +2,7 @@
  * hero: Stage · nav: wordmark and two pages · footer: one row · imagery: the product · signature: a Mac in session on a wide iPhone · kiln: ember
  * axes: dark/grotesk-sans/warm · posture: committed · contrast: pass · fold: pass · v2.0.0 */
 /* Hallmark · pre-emit critique: P3 H4 E3 S5 R4 V4 · weakest: E, the type is the system face; the only color is in the pictures and in one button */
-/* Hallmark · dismissed 58 · the privacy policy is a legal text in two languages, so it has more words than a page */
+/* Hallmark · dismissed 58 · the privacy policy is a legal text in nine languages, so it has more words than a page */
 /* Hallmark · waive 1 · the display is the system face · Twinpoint readers use Apple devices, the theme font has no Cyrillic, and the privacy page promises no third parties */
 @import url("./tokens.css");
 @import url("./base.css");
@@ -12,8 +12,17 @@
 .nav nav, .foot nav { display: flex; flex-wrap: wrap; gap: 0 var(--space-lg); }
 .nav a, .foot a { display: inline-flex; align-items: center; min-height: 44px; color: var(--color-ink-2); text-decoration: none; }
 .nav a:hover, .foot a:hover, .nav nav a[aria-current] { color: var(--color-ink); text-decoration: underline; }
+.nav nav { margin-inline-start: auto; }
 .nav .mark { gap: var(--space-xs); color: var(--color-ink); font-weight: 600; }
 .nav .mark:hover { text-decoration: none; }
+.lang { position: relative; color: var(--color-ink-2); }
+.lang summary { display: inline-flex; align-items: center; gap: var(--space-xs); min-height: 44px; cursor: pointer; list-style: none; }
+.lang summary::-webkit-details-marker { display: none; }
+.lang summary::after { content: ""; width: 0.4em; height: 0.4em; border: solid currentColor; border-width: 0 1.5px 1.5px 0; transform: translateY(-25%) rotate(45deg); }
+.lang summary:hover, .lang[open] summary { color: var(--color-ink); }
+.lang ul { position: absolute; inset-inline-end: 0; z-index: var(--z-dropdown); min-width: 13rem; margin: 0; padding: var(--space-xs); border-radius: var(--radius-well); background: var(--color-paper-3); box-shadow: 0 0 0 1px var(--color-rule), var(--shadow-card); list-style: none; }
+.lang li a { display: flex; padding-inline: var(--space-sm); }
+.lang li a[aria-current] { color: var(--color-ink); font-weight: 600; }
 .foot { margin-top: var(--section-gap); border-top: var(--rule-hair) solid var(--color-rule); color: var(--color-muted); }
 
 /* Buttons */
@@ -77,6 +86,12 @@ figcaption { margin-top: var(--space-md); color: var(--color-muted); }
 .needs { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--gap-columns); margin: var(--space-xl) 0 0; }
 .needs dd { margin: var(--space-2xs) 0 0; color: var(--color-muted); }
 
+/* The page that opens the site in the language of the browser */
+.choose { display: grid; justify-items: start; align-content: center; gap: var(--space-lg); min-height: 100svh; padding-block: var(--space-2xl); }
+.choose ul { display: grid; grid-template-columns: repeat(auto-fill, minmax(12rem, 1fr)); width: 100%; margin: 0; padding: 0; list-style: none; }
+.choose a { display: inline-flex; align-items: center; min-height: 44px; color: var(--color-ink-2); }
+.choose a:hover { color: var(--color-ink); }
+
 /* Guide and policy */
 .doc { display: grid; grid-template-columns: minmax(0, 3fr) minmax(0, 8fr); gap: var(--space-3xl); padding-top: var(--space-3xl); }
 .toc { position: sticky; top: var(--space-xl); align-self: start; display: grid; }
@@ -104,6 +119,14 @@ th, td { padding: var(--space-md) var(--space-lg) var(--space-md) 0; border-top:
 thead th { border-top: 0; font-size: var(--text-sm); font-weight: 500; }
 tbody th { font-weight: 600; }
 
+/* Chinese, Japanese and Korean letters are square: they need more space. A line must not split a word. */
+:root:is(:lang(zh), :lang(ja), :lang(ko)) { --tracking-display: 0; }
+:is(h1, h2, h3):is(:lang(zh), :lang(ja), :lang(ko)) { line-height: 1.3; }
+:lang(ko) { word-break: keep-all; }
+:lang(ja) { line-break: strict; word-break: auto-phrase; }
+/* The Japanese heads have <wbr> between the phrases. */
+:is(h1, h2):lang(ja) { word-break: keep-all; }
+
 @media (max-width: 60rem) {
   .hero__text, .head-split, .split, .get, .doc { grid-template-columns: minmax(0, 1fr); gap: var(--space-xl); }
   .hero__text, .head-split { gap: var(--space-md); }
@@ -116,6 +139,10 @@ tbody th { font-weight: 600; }
   .toc { position: static; }
 }
 @media (max-width: 40rem) {
+  .nav__row, .nav nav { column-gap: var(--space-md); }
+  .nav nav { order: 1; width: 100%; margin: 0; }
+  /* The menu opens to the left, so the button must stay at the right edge. */
+  .lang { margin-inline-start: auto; }
   .modes, .facts, .needs, .rows > div { grid-template-columns: minmax(0, 1fr); }
   .rows > div { gap: var(--space-2xs); }
   .screen { border-radius: var(--radius-well); }

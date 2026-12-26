@@ -1,139 +1,46 @@
 <!doctype html>
-<html lang="ru">
+<html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="color-scheme" content="dark">
-<title>Инструкция Twinpoint</title>
-<meta name="description" content="Как настроить Twinpoint на Mac, подключить iPhone или iPad и пользоваться звуком, камерой и буфером обмена.">
+<title>Twinpoint Guide</title>
+<meta name="description" content="How to set up Twinpoint on the Mac, connect an iPhone or iPad, and use the sound, the camera and the clipboard.">
+<link rel="alternate" hreflang="ru" href="https://746ideas.github.io/twinpoint/ru/guide.html">
+<link rel="alternate" hreflang="en" href="https://746ideas.github.io/twinpoint/en/guide.html">
+<link rel="alternate" hreflang="es" href="https://746ideas.github.io/twinpoint/es/guide.html">
+<link rel="alternate" hreflang="de" href="https://746ideas.github.io/twinpoint/de/guide.html">
+<link rel="alternate" hreflang="fr" href="https://746ideas.github.io/twinpoint/fr/guide.html">
+<link rel="alternate" hreflang="pt-BR" href="https://746ideas.github.io/twinpoint/pt-BR/guide.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://746ideas.github.io/twinpoint/zh-Hans/guide.html">
+<link rel="alternate" hreflang="ja" href="https://746ideas.github.io/twinpoint/ja/guide.html">
+<link rel="alternate" hreflang="ko" href="https://746ideas.github.io/twinpoint/ko/guide.html">
+<link rel="alternate" hreflang="x-default" href="https://746ideas.github.io/twinpoint/guide.html">
 <link rel="icon" href="img/icon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="site.css">
+<script>
+// Opens the page in the first language of the browser that the site has.
+const folders = ["ru", "en", "es", "de", "fr", "pt-BR", "zh-Hans", "ja", "ko"];
+const codes = (navigator.languages || [navigator.language]).map((tag) => tag.split("-")[0].toLowerCase());
+const folder = codes.map((code) => folders.find((name) => name.split("-")[0] === code)).find(Boolean) || "en";
+location.replace(`${folder}/guide.html${location.hash}`);
+</script>
 </head>
 <body>
-<header class="nav"><div class="container nav__row">
-  <a class="mark" href="index.html"><img src="img/icon.svg" width="32" height="32" alt="">Twinpoint</a>
-  <nav aria-label="Страницы"><a href="guide.html" aria-current="page">Инструкция</a><a href="privacy.html">Конфиденциальность</a></nav>
-</div></header>
-
-<main class="container doc">
-  <nav class="toc" aria-label="Содержание">
-    <a href="#mac">Настрой Mac</a>
-    <a href="#connect">Подключи устройство</a>
-    <a href="#gestures">Жесты</a>
-    <a href="#sound">Звук</a>
-    <a href="#camera">Камера и микрофон</a>
-    <a href="#clipboard">Буфер обмена</a>
-    <a href="#trouble">Если не работает</a>
-    <a href="#remove">Отключить доступ</a>
-  </nav>
-
-  <article class="prose">
-    <h1 class="display-s">Инструкция</h1>
-    <p class="lead">Нужны Mac с macOS 26, iPhone или iPad с iOS 26 или iPadOS 26 и общая сеть Wi‑Fi.</p>
-
-    <section id="mac">
-      <h2>Настрой Mac</h2>
-      <ol>
-        <li>Перенеси Twinpoint в папку «Программы» и открой его. Значок появится в строке меню. Файл для Mac скоро будет на <a href="index.html">главной странице</a>.</li>
-        <li>Нажми на значок. В разделе «Нужны права» нажми «Разрешить…» у строки «Запись экрана». Twinpoint показывает экран Mac на устройстве.</li>
-        <li>Перезапусти Twinpoint, если macOS попросит.</li>
-        <li>Нажми «Разрешить…» у строки «Мышь и клавиатура». Без этого права ты увидишь экран, но не сможешь управлять.</li>
-      </ol>
-      <p>Когда все готово, в меню написано «Готов к подключению».</p>
-      <p>Право «Поля ввода» необязательно. С ним клавиатура на устройстве открывается сама, когда ты нажимаешь на поле.</p>
-    </section>
-
-    <section id="connect">
-      <h2>Подключи устройство</h2>
-      <ol>
-        <li>Открой Twinpoint на iPhone или iPad и разреши доступ к локальной сети.</li>
-        <li>На Mac нажми «Подключить устройство…». Появится QR-код.</li>
-        <li>На устройстве выбери свой Mac и отсканируй код. Код можно ввести и вручную.</li>
-      </ol>
-      <p class="warn"><strong>Не показывай код другим людям.</strong> Он дает полный доступ к твоему Mac.</p>
-      <p>Это нужно сделать один раз. Потом просто выбирай Mac в списке.</p>
-      <div class="pair">
-        <figure><img class="screen" src="img/list.jpg" width="760" height="1652" alt="Список «Мои Mac» на iPhone" loading="lazy"><figcaption>Новый Mac отмечен знаком «+».</figcaption></figure>
-        <figure><img class="screen" src="img/pair.jpg" width="900" height="970" alt="Экран подключения с полем для кода" loading="lazy"><figcaption>Код можно ввести вручную.</figcaption></figure>
-      </div>
-    </section>
-
-    <section id="gestures">
-      <h2>Жесты</h2>
-      <table>
-        <thead><tr><th scope="col">Жест</th><th scope="col">Что делает Mac</th></tr></thead>
-        <tbody>
-          <tr><th scope="row">Касание</th><td>Нажимает левую кнопку мыши</td></tr>
-          <tr><th scope="row">Касание двумя пальцами</th><td>Нажимает правую кнопку мыши</td></tr>
-          <tr><th scope="row">Долгое нажатие и движение</th><td>Перетаскивает</td></tr>
-          <tr><th scope="row">Движение двумя пальцами</th><td>Прокручивает</td></tr>
-          <tr><th scope="row">Сведение и разведение пальцев</th><td>Меняет размер картинки на устройстве</td></tr>
-          <tr><th scope="row">Смахивание тремя пальцами</th><td>Переключает рабочий стол</td></tr>
-        </tbody>
-      </table>
-      <p>Режим курсора выбери в меню сеанса, в пункте «Управление»:</p>
-      <ul>
-        <li><strong>Касание и тачпад.</strong> Далекое касание переносит курсор к пальцу. Рядом с курсором палец ведет его.</li>
-        <li><strong>Касание.</strong> Mac нажимает там, где палец.</li>
-        <li><strong>Тачпад.</strong> Палец двигает курсор, место касания не важно.</li>
-      </ul>
-      <figure class="phone"><img class="screen" src="img/menu.jpg" width="760" height="1652" alt="Меню сеанса с тремя режимами курсора" loading="lazy"><figcaption>Меню открывает кнопка с тремя точками.</figcaption></figure>
-    </section>
-
-    <section id="sound">
-      <h2>Звук</h2>
-      <p>Во время сеанса звук Mac играет на устройстве, а Mac молчит. После сеанса звук возвращается на Mac.</p>
-      <p>В первом сеансе macOS спросит о записи звука. Разреши ее, иначе звука не будет.</p>
-      <p>Чтобы оставить звук на Mac, выключи «Звук Mac на этом устройстве» в меню сеанса.</p>
-    </section>
-
-    <section id="camera">
-      <h2>Камера и микрофон</h2>
-      <ol>
-        <li>В меню Twinpoint на Mac нажми «Установить…» у строки «Камера Twinpoint». Потом разреши камеру в настройках: «General», «Login Items &amp; Extensions», «Camera Extensions».</li>
-        <li>Нажми «Установить…» у строки «Микрофон Twinpoint». macOS попросит пароль администратора, и звук прервется на несколько секунд.</li>
-        <li>Подключись к Mac с устройства.</li>
-        <li>Выбери «Twinpoint» как камеру или микрофон в программе на Mac.</li>
-      </ol>
-      <p>В первый раз устройство спросит разрешение. Во время передачи на экране виден значок с кнопкой «Выключить».</p>
-      <figure><img class="screen" src="img/ask-top.jpg" width="900" height="641" alt="Вопрос: передавать камеру и микрофон на MacBook Pro? Кнопки «Не сейчас» и «Разрешить»" loading="lazy"><figcaption>Без ответа «Разрешить» Mac ничего не получит.</figcaption></figure>
-    </section>
-
-    <section id="clipboard">
-      <h2>Буфер обмена</h2>
-      <p><strong>С Mac на устройство.</strong> Скопируй текст или картинку на Mac во время сеанса, и они появятся в буфере устройства.</p>
-      <p><strong>С устройства на Mac.</strong> Скопируй на устройстве, вернись в сеанс, нажми на поле ввода и на кнопку «Вставить».</p>
-      <figure><img class="screen" src="img/toolbar.jpg" width="1000" height="282" alt="Панель сеанса с клавишами Mac" loading="lazy"><figcaption>«Вставить» вторая слева в верхнем ряду.</figcaption></figure>
-      <p>Файлы не передаются. Чтобы буфер Mac не приходил на устройство, выключи «Буфер Mac на этом устройстве» в меню сеанса.</p>
-    </section>
-
-    <section id="trouble">
-      <h2>Если не работает</h2>
-      <h3>Mac не появляется в списке</h3>
-      <ul>
-        <li>Проверь, что Twinpoint открыт на Mac.</li>
-        <li>Подключи оба устройства к одной сети Wi‑Fi. Гостевая сеть может их разделять.</li>
-        <li>На устройстве открой «Настройки», найди Twinpoint и включи «Локальная сеть».</li>
-      </ul>
-      <h3>Экран виден, но Mac не слушается</h3>
-      <p>Открой меню Twinpoint на Mac и выдай право «Мышь и клавиатура».</p>
-      <h3>Код больше не действует</h3>
-      <p>Код действует 2 минуты. Нажми «Показать новый код» на Mac.</p>
-      <h3>Панель сеанса скрыта</h3>
-      <p>Нажми в угол, где была стрелка. Панель вернется, а в ее меню есть «Отключиться».</p>
-    </section>
-
-    <section id="remove">
-      <h2>Отключить доступ</h2>
-      <p>На Mac открой меню Twinpoint и нажми «Забыть…» у нужного устройства. Оно больше не сможет подключиться без нового кода.</p>
-      <p>Осталась проблема? Напиши на <a href="mailto:madiyar.orazaly@gmail.com">madiyar.orazaly@gmail.com</a>.</p>
-    </section>
-  </article>
+<main class="container choose">
+  <img src="img/icon.svg" width="96" height="96" alt="">
+  <h1>Twinpoint</h1>
+  <ul>
+      <li><a href="ru/guide.html" hreflang="ru" lang="ru">Русский</a></li>
+      <li><a href="en/guide.html" hreflang="en" lang="en">English</a></li>
+      <li><a href="es/guide.html" hreflang="es" lang="es">Español</a></li>
+      <li><a href="de/guide.html" hreflang="de" lang="de">Deutsch</a></li>
+      <li><a href="fr/guide.html" hreflang="fr" lang="fr">Français</a></li>
+      <li><a href="pt-BR/guide.html" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a></li>
+      <li><a href="zh-Hans/guide.html" hreflang="zh-Hans" lang="zh-Hans">简体中文</a></li>
+      <li><a href="ja/guide.html" hreflang="ja" lang="ja">日本語</a></li>
+      <li><a href="ko/guide.html" hreflang="ko" lang="ko">한국어</a></li>
+  </ul>
 </main>
-
-<footer class="foot"><div class="container foot__row">
-  <p>Twinpoint</p>
-  <nav aria-label="Ссылки внизу"><a href="index.html">Главная</a><a href="privacy.html">Конфиденциальность</a><a href="mailto:madiyar.orazaly@gmail.com">Написать</a></nav>
-</div></footer>
 </body>
 </html>

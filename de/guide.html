@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark">
+<title>Twinpoint-Anleitung</title>
+<meta name="description" content="So richtest du Twinpoint auf dem Mac ein, verbindest ein iPhone oder iPad und nutzt Ton, Kamera und Zwischenablage.">
+<link rel="alternate" hreflang="ru" href="https://746ideas.github.io/twinpoint/ru/guide.html">
+<link rel="alternate" hreflang="en" href="https://746ideas.github.io/twinpoint/en/guide.html">
+<link rel="alternate" hreflang="es" href="https://746ideas.github.io/twinpoint/es/guide.html">
+<link rel="alternate" hreflang="de" href="https://746ideas.github.io/twinpoint/de/guide.html">
+<link rel="alternate" hreflang="fr" href="https://746ideas.github.io/twinpoint/fr/guide.html">
+<link rel="alternate" hreflang="pt-BR" href="https://746ideas.github.io/twinpoint/pt-BR/guide.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://746ideas.github.io/twinpoint/zh-Hans/guide.html">
+<link rel="alternate" hreflang="ja" href="https://746ideas.github.io/twinpoint/ja/guide.html">
+<link rel="alternate" hreflang="ko" href="https://746ideas.github.io/twinpoint/ko/guide.html">
+<link rel="alternate" hreflang="x-default" href="https://746ideas.github.io/twinpoint/guide.html">
+<link rel="icon" href="../img/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../site.css">
+</head>
+<body>
+<header class="nav"><div class="container nav__row">
+  <a class="mark" href="index.html"><img src="../img/icon.svg" width="32" height="32" alt="">Twinpoint</a>
+  <nav aria-label="Seiten"><a href="guide.html" aria-current="page">Anleitung</a><a href="privacy.html">Datenschutz</a></nav>
+  <details class="lang">
+    <summary aria-label="Sprache: Deutsch">Deutsch</summary>
+    <ul>
+      <li><a href="../ru/guide.html" hreflang="ru" lang="ru">Русский</a></li>
+      <li><a href="../en/guide.html" hreflang="en" lang="en">English</a></li>
+      <li><a href="../es/guide.html" hreflang="es" lang="es">Español</a></li>
+      <li><a href="../de/guide.html" hreflang="de" lang="de" aria-current="true">Deutsch</a></li>
+      <li><a href="../fr/guide.html" hreflang="fr" lang="fr">Français</a></li>
+      <li><a href="../pt-BR/guide.html" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a></li>
+      <li><a href="../zh-Hans/guide.html" hreflang="zh-Hans" lang="zh-Hans">简体中文</a></li>
+      <li><a href="../ja/guide.html" hreflang="ja" lang="ja">日本語</a></li>
+      <li><a href="../ko/guide.html" hreflang="ko" lang="ko">한국어</a></li>
+    </ul>
+  </details>
+</div></header>
+
+<main class="container doc">
+  <nav class="toc" aria-label="Inhalt">
+    <a href="#mac">Mac einrichten</a>
+    <a href="#connect">Gerät verbinden</a>
+    <a href="#gestures">Gesten</a>
+    <a href="#sound">Ton</a>
+    <a href="#camera">Kamera und Mikrofon</a>
+    <a href="#clipboard">Zwischenablage</a>
+    <a href="#trouble">Wenn etwas nicht klappt</a>
+    <a href="#remove">Zugriff entfernen</a>
+  </nav>
+
+  <article class="prose">
+    <h1 class="display-s">Anleitung</h1>
+    <p class="lead">Du brauchst einen Mac mit macOS 26, ein iPhone oder iPad mit iOS 26 oder iPadOS 26 und ein gemeinsames WLAN.</p>
+
+    <section id="mac">
+      <h2>Mac einrichten</h2>
+      <ol>
+        <li>Bewege Twinpoint in den Ordner „Programme“ und öffne es. Das Symbol erscheint in der Menüleiste. Die Datei für den Mac gibt es bald auf der <a href="index.html">Startseite</a>.</li>
+        <li>Klicke auf das Symbol. Klicke unter „Berechtigungen nötig“ neben „Bildschirmaufnahme“ auf „Erlauben …“. Twinpoint zeigt den Mac-Bildschirm auf dem Gerät.</li>
+        <li>Starte Twinpoint neu, wenn macOS dich darum bittet.</li>
+        <li>Klicke neben „Maus und Tastatur“ auf „Erlauben …“. Ohne diese Berechtigung siehst du den Bildschirm, kannst ihn aber nicht steuern.</li>
+      </ol>
+      <p>Wenn alles fertig ist, steht im Menü „Bereit zum Verbinden“.</p>
+      <p>Die Berechtigung „Textfelder“ ist optional. Mit ihr öffnet sich die Tastatur auf dem Gerät, wenn du auf ein Feld tippst.</p>
+    </section>
+
+    <section id="connect">
+      <h2>Gerät verbinden</h2>
+      <ol>
+        <li>Öffne Twinpoint auf dem iPhone oder iPad und erlaube den Zugriff auf das lokale Netzwerk.</li>
+        <li>Klicke auf dem Mac auf „Gerät verbinden …“. Ein QR-Code erscheint.</li>
+        <li>Wähle auf dem Gerät deinen Mac und scanne den Code. Du kannst ihn auch manuell eingeben.</li>
+      </ol>
+      <p class="warn"><strong>Zeige den Code niemandem.</strong> Er gibt vollen Zugriff auf deinen Mac.</p>
+      <p>Das machst du nur einmal. Danach wählst du den Mac einfach in der Liste.</p>
+      <div class="pair">
+        <figure><img class="screen" src="img/list.jpg" width="760" height="1652" alt="Liste „Meine Macs“ auf dem iPhone" loading="lazy"><figcaption>Ein neuer Mac hat ein „+“.</figcaption></figure>
+        <figure><img class="screen" src="img/pair.jpg" width="900" height="970" alt="Kopplungsansicht mit einem Feld für den Code" loading="lazy"><figcaption>Du kannst den Code manuell eingeben.</figcaption></figure>
+      </div>
+    </section>
+
+    <section id="gestures">
+      <h2>Gesten</h2>
+      <table>
+        <thead><tr><th scope="col">Geste</th><th scope="col">Was der Mac macht</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">Touch</th><td>Klickt mit der linken Maustaste</td></tr>
+          <tr><th scope="row">Mit zwei Fingern tippen</th><td>Klickt mit der rechten Maustaste</td></tr>
+          <tr><th scope="row">Gedrückt halten und bewegen</th><td>Bewegt das Objekt</td></tr>
+          <tr><th scope="row">Zwei Finger bewegen</th><td>Scrollt</td></tr>
+          <tr><th scope="row">Finger zusammen- oder auseinanderziehen</th><td>Ändert die Größe des Bildes auf dem Gerät</td></tr>
+          <tr><th scope="row">Mit drei Fingern streichen</th><td>Wechselt den Schreibtisch</td></tr>
+        </tbody>
+      </table>
+      <p>Wähle den Zeigermodus im Sitzungsmenü:</p>
+      <ul>
+        <li><strong>Touch und Trackpad.</strong> Eine Berührung weit weg holt den Zeiger zum Finger. In der Nähe führt ihn der Finger.</li>
+        <li><strong>Touch.</strong> Der Mac klickt dort, wo dein Finger ist.</li>
+        <li><strong>Trackpad.</strong> Der Finger bewegt den Zeiger von jeder Stelle des Bildschirms aus.</li>
+      </ul>
+      <figure class="phone"><img class="screen" src="img/menu.jpg" width="760" height="1652" alt="Sitzungsmenü mit drei Zeigermodi" loading="lazy"><figcaption>Die Taste mit den drei Punkten öffnet das Menü.</figcaption></figure>
+    </section>
+
+    <section id="sound">
+      <h2>Ton</h2>
+      <p>Während einer Sitzung kommt der Ton des Mac aus dem Gerät und der Mac bleibt stumm. Danach kommt der Ton wieder aus dem Mac.</p>
+      <p>In der ersten Sitzung fragt macOS nach der Audioaufnahme. Erlaube sie, sonst gibt es keinen Ton.</p>
+      <p>Damit der Ton auf dem Mac bleibt, schalte im Sitzungsmenü „Mac-Ton auf diesem Gerät“ aus.</p>
+    </section>
+
+    <section id="camera">
+      <h2>Kamera und Mikrofon</h2>
+      <ol>
+        <li>Klicke im Twinpoint-Menü auf dem Mac neben „Twinpoint-Kamera“ auf „Installieren …“. Erlaube dann die Kamera in den Einstellungen: „Allgemein“, „Anmeldeobjekte &amp; Erweiterungen“, „Kameraerweiterungen“.</li>
+        <li>Klicke neben „Twinpoint-Mikrofon“ auf „Installieren …“. macOS fragt nach einem Administratorpasswort und der Ton setzt einige Sekunden aus.</li>
+        <li>Verbinde dich vom Gerät aus mit dem Mac.</li>
+        <li>Wähle „Twinpoint“ in einer App auf dem Mac als Kamera oder Mikrofon.</li>
+      </ol>
+      <p>Beim ersten Mal fragt das Gerät nach deiner Erlaubnis. Während der Übertragung zeigt der Bildschirm einen Hinweis mit der Taste „Ausschalten“.</p>
+      <figure><img class="screen" src="img/ask-top.jpg" width="900" height="641" alt="Frage: Kamera und Mikrofon an MacBook Pro senden? Tasten „Jetzt nicht“ und „Erlauben“" loading="lazy"><figcaption>Ohne die Antwort „Erlauben“ bekommt der Mac nichts.</figcaption></figure>
+    </section>
+
+    <section id="clipboard">
+      <h2>Zwischenablage</h2>
+      <p><strong>Vom Mac zum Gerät.</strong> Kopiere während einer Sitzung Text oder ein Bild auf dem Mac. Es erscheint in der Zwischenablage des Geräts.</p>
+      <p><strong>Vom Gerät zum Mac.</strong> Kopiere auf dem Gerät, kehre zur Sitzung zurück, tippe auf ein Textfeld und auf die Taste „Einsetzen“.</p>
+      <figure><img class="screen" src="img/toolbar.jpg" width="1000" height="282" alt="Sitzungsleiste mit den Mac-Tasten" loading="lazy"><figcaption>„Einsetzen“ ist die zweite Taste von links in der oberen Reihe.</figcaption></figure>
+      <p>Dateien werden nicht übertragen. Damit die Zwischenablage des Mac nicht auf das Gerät kommt, schalte im Sitzungsmenü „Zwischenablage vom Mac“ aus.</p>
+    </section>
+
+    <section id="trouble">
+      <h2>Wenn etwas nicht klappt</h2>
+      <h3>Der Mac erscheint nicht in der Liste</h3>
+      <ul>
+        <li>Prüfe, ob Twinpoint auf dem Mac geöffnet ist.</li>
+        <li>Verbinde beide Geräte mit demselben WLAN. Ein Gastnetzwerk kann sie voneinander trennen.</li>
+        <li>Öffne auf dem Gerät „Einstellungen“, suche Twinpoint und schalte „Lokales Netzwerk“ ein.</li>
+      </ul>
+      <h3>Der Bildschirm ist zu sehen, aber der Mac reagiert nicht</h3>
+      <p>Öffne das Twinpoint-Menü auf dem Mac und erlaube „Maus und Tastatur“.</p>
+      <h3>Der Code ist abgelaufen</h3>
+      <p>Ein Code gilt 2 Minuten. Klicke auf dem Mac auf „Neuen Code anzeigen“.</p>
+      <h3>Die Sitzungsleiste ist ausgeblendet</h3>
+      <p>Tippe in die Ecke, in der der Pfeil war. Die Leiste erscheint wieder und in ihrem Menü steht „Trennen“.</p>
+    </section>
+
+    <section id="remove">
+      <h2>Zugriff entfernen</h2>
+      <p>Öffne auf dem Mac das Twinpoint-Menü und klicke neben dem Gerät auf „Entfernen …“. Danach kann es sich nur mit einem neuen Code verbinden.</p>
+      <p>Immer noch ein Problem? Schreibe an <a href="mailto:madiyar.orazaly@gmail.com">madiyar.orazaly@gmail.com</a>.</p>
+    </section>
+  </article>
+</main>
+
+<footer class="foot"><div class="container foot__row">
+  <p>Twinpoint</p>
+  <nav aria-label="Links am Seitenende"><a href="index.html">Startseite</a><a href="guide.html">Anleitung</a><a href="privacy.html">Datenschutz</a><a href="mailto:madiyar.orazaly@gmail.com">E-Mail schreiben</a></nav>
+</div></footer>
+</body>
+</html>
