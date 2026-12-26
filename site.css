@@ -1,0 +1,110 @@
+/* Hallmark · shape: Workbench · genre: modern-minimal · theme: Coral (deal 2/3, seed twinpoint-mac-iphone-ipad-4e69·a255c368·2026-12-26·r0) · job: try · draw: 178243
+ * hero: Settled · nav: wordmark and two pages · footer: one row · imagery: the product · signature: the real list that finds the Mac
+ * axes: light/grotesk-sans/warm · posture: restrained · contrast: pass · fold: not rendered · v2.0.0 */
+/* Hallmark · pre-emit critique: P3 H4 E3 S4 R5 V4 · weakest: E, nobody rendered the page yet; kept to plain grids that do not depend on a picture */
+/* Hallmark · dismissed 58 · the privacy policy is a legal text in two languages, so it has more words than a page */
+/* Hallmark · waive 1 · the display is the system face · Twinpoint readers use Apple devices, the theme font has no Cyrillic, and the privacy page promises no third parties */
+@import url("./tokens.css");
+@import url("./base.css");
+
+/* Header and footer */
+.nav { border-bottom: var(--rule-hair) solid var(--color-rule); }
+.nav__row, .foot__row { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: var(--space-xs) var(--space-lg); padding-block: var(--space-sm); }
+.nav nav, .foot nav { display: flex; flex-wrap: wrap; gap: 0 var(--space-lg); }
+.nav a, .foot a { display: inline-flex; align-items: center; min-height: 44px; text-decoration: none; }
+.nav a:hover, .foot a:hover, .nav nav a[aria-current] { text-decoration: underline; }
+.mark { gap: var(--space-xs); font-weight: 600; }
+.nav .mark:hover { text-decoration: none; }
+.foot { margin-top: var(--section-gap); border-top: var(--rule-hair) solid var(--color-rule); color: var(--color-muted); }
+
+/* Buttons */
+.btn { display: inline-flex; align-items: center; justify-content: center; min-height: 48px; padding: 0 var(--space-lg); border: 0; border-radius: var(--radius-stock); font-weight: 500; line-height: 1; text-decoration: none; white-space: nowrap; cursor: pointer; transition: transform var(--dur-short) var(--ease-out); }
+.btn--ink { background: var(--color-board); color: var(--color-board-type); box-shadow: var(--cast-stock); }
+.btn--quiet { background: transparent; color: var(--color-ink); box-shadow: inset 0 0 0 1px var(--color-rule-2); }
+.btn:hover { transform: translateY(-1px); }
+.btn:active { transform: translateY(1px); }
+.btn:focus-visible { outline: 2px solid var(--color-focus); outline-offset: 2px; }
+.btn:disabled { color: var(--color-muted); cursor: not-allowed; transform: none; }
+@media (prefers-reduced-motion: reduce) { .btn, .btn:hover, .btn:active { transform: none; transition: none; } }
+
+/* Screens of the app. The pictures end below the last control, so the frame has no lower edge. */
+.screen { margin: 0; overflow: hidden; border-radius: var(--space-xl) var(--space-xl) 0 0; box-shadow: var(--edge-stock), var(--cast-stock-lift); }
+.screen img { width: 100%; }
+
+/* Main page */
+.hero { background: linear-gradient(100deg, var(--color-cotton), var(--color-desk) 62%); }
+.hero__grid { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 4fr); gap: var(--space-3xl); align-items: center; min-height: min(calc(100svh - 72px), 800px); }
+.hero .lead { margin-top: var(--space-lg); }
+.hero .screen { align-self: end; max-width: 420px; margin-top: var(--space-2xl); }
+.actions { display: flex; flex-wrap: wrap; gap: var(--space-sm); margin-top: var(--space-xl); }
+
+.section { padding-top: var(--section-gap); }
+.section--l { padding-top: var(--section-gap-l); }
+.split { display: grid; grid-template-columns: minmax(0, 4fr) minmax(0, 7fr); gap: var(--space-3xl); align-items: center; }
+.steps { margin: var(--space-2xl) 0 0; padding: 0; list-style: none; counter-reset: step; }
+.steps li { position: relative; padding: var(--space-lg) 0 var(--space-lg) var(--space-2xl); border-top: var(--rule-hair) solid var(--color-rule); counter-increment: step; }
+.steps li::before { content: counter(step); position: absolute; left: 0; font-size: var(--text-title); font-weight: 600; line-height: 1.2; color: var(--color-accent-2); }
+.steps p { margin-top: var(--space-xs); color: var(--color-muted); }
+
+.rows { margin: var(--space-2xl) 0 0; }
+.rows > div { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: var(--gap-columns); align-items: baseline; padding-block: var(--space-xl); border-top: var(--rule-hair) solid var(--color-rule); }
+.rows dt { font-size: var(--text-title); font-weight: 600; line-height: 1.2; }
+.rows dd { margin: 0; font-size: var(--text-lead); line-height: 1.45; }
+
+.band { margin-top: var(--section-gap); padding-block: var(--section-gap-s); background: var(--color-paper-2); }
+table { width: 100%; border-collapse: collapse; text-align: left; }
+th, td { padding: var(--space-md) var(--space-lg) var(--space-md) 0; border-top: var(--rule-hair) solid var(--color-rule-2); vertical-align: baseline; }
+thead th { border-top: 0; font-size: var(--text-sm); font-weight: 500; color: var(--color-muted); }
+tbody th { font-weight: 600; }
+.flows { margin-top: var(--space-2xl); }
+.flows tbody th { font-size: var(--text-title); }
+.flows tbody :is(th, td) { padding-block: var(--space-lg); }
+
+.board { padding-block: var(--section-gap-s); background: var(--color-board); color: var(--color-board-type); }
+.board :focus-visible { outline-color: var(--color-accent); }
+.board__grid { display: grid; grid-template-columns: minmax(0, 6fr) minmax(0, 5fr); gap: var(--space-3xl); align-items: center; }
+.facts { margin: 0; padding: 0; list-style: none; font-size: var(--text-lead); line-height: 1.45; }
+.facts li { padding-block: var(--space-md); border-bottom: var(--rule-hair) solid var(--color-muted); }
+.board__link { margin-top: var(--space-lg); }
+.board__link a { display: inline-flex; align-items: center; min-height: 44px; }
+
+.get { display: grid; grid-template-columns: 240px minmax(0, 1fr); gap: var(--space-3xl); align-items: center; }
+.get .lead { margin-top: var(--space-md); }
+.needs { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--gap-columns); margin: var(--space-xl) 0 0; }
+.needs dt { font-size: var(--text-title); font-weight: 600; }
+.needs dd { margin: var(--space-2xs) 0 0; color: var(--color-muted); }
+
+/* Guide and policy */
+.doc { display: grid; grid-template-columns: minmax(0, 3fr) minmax(0, 8fr); gap: var(--space-3xl); padding-top: var(--space-3xl); }
+.toc { position: sticky; top: var(--space-xl); align-self: start; display: grid; }
+.toc a { display: inline-flex; align-items: center; min-height: 44px; color: var(--color-muted); text-decoration: none; }
+.toc a:hover { color: var(--color-ink); text-decoration: underline; }
+.prose { max-width: 68ch; }
+.prose .lead { margin-top: var(--space-lg); }
+.prose section { padding-top: var(--space-2xl); }
+.prose h2 { font-size: var(--text-3xl); }
+.prose .display-s { font-size: var(--text-display-s); }
+.prose h3 { margin-top: var(--space-xl); }
+.prose :is(p, ol, ul, table) { margin-block: var(--space-md) 0; }
+.prose li + li { margin-top: var(--space-xs); }
+.prose .meta { color: var(--color-muted); }
+.prose + .prose { margin-top: var(--section-gap); }
+.prose .warn { padding: var(--space-md) var(--space-lg); border-radius: var(--radius-card); background: var(--color-paper-3); }
+
+@media (max-width: 60rem) {
+  .hero__grid, .split, .board__grid, .get, .doc { grid-template-columns: minmax(0, 1fr); gap: var(--space-2xl); }
+  .hero__grid { min-height: 0; padding-top: var(--space-2xl); }
+  .hero .screen { margin: 0 auto; }
+  .split > .screen { order: 1; max-width: 420px; margin-inline: auto; }
+  .get img { width: 120px; height: 120px; }
+  .toc { position: static; }
+}
+@media (max-width: 40rem) {
+  .rows > div, .needs { grid-template-columns: minmax(0, 1fr); gap: var(--space-xs); }
+  .rows > div { padding-block: var(--space-lg); }
+  .needs { gap: var(--space-lg); }
+  /* A phone shows each row of the table as a block. */
+  .flows thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+  .flows tr { display: block; padding-block: var(--space-md); border-top: var(--rule-hair) solid var(--color-rule-2); }
+  .flows tbody :is(th, td) { display: block; padding: var(--space-2xs) 0; border: 0; }
+}
