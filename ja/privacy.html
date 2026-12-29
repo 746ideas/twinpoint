@@ -43,23 +43,25 @@
   <nav class="toc" aria-label="目次">
     <a href="#s1">概要</a>
     <a href="#s2">デバイスと<wbr>Macの間の<wbr>データ</a>
-    <a href="#s3">アクセス権</a>
-    <a href="#s4">デバイスに<wbr>保存される<wbr>データ</a>
-    <a href="#s5">データを<wbr>削除する<wbr>方法</a>
-    <a href="#s6">クラッシュ<wbr>レポート</a>
-    <a href="#s7">変更と連絡先</a>
+    <a href="#s3">外出先からの<wbr>アクセス</a>
+    <a href="#s4">アクセス権</a>
+    <a href="#s5">デバイスに<wbr>保存される<wbr>データ</a>
+    <a href="#s6">データを<wbr>削除する<wbr>方法</a>
+    <a href="#s7">クラッシュ<wbr>レポート</a>
+    <a href="#s8">変更と連絡先</a>
   </nav>
 
   <article class="prose">
     <h1 class="display-s">Twinpoint<wbr>プライバシー<wbr>ポリシー</h1>
-    <p class="meta">日付：2026年12月27日</p>
+    <p class="meta">日付：2026年12月30日</p>
     <p>TwinpointはiPhoneまたはiPadからMacを操作するアプリです。このポリシーは、iPhoneとiPad用のアプリと、Mac用のTwinpointアプリに適用されます。
 </p>
     <section id="s1">
       <h2>概要</h2>
       <ul>
-        <li>当方はあなたのデータを収集しません。Twinpointには当方のサーバ、アカウント、広告、解析はありません。</li>
-        <li>データはローカルネットワークを通じて、あなたのデバイスとMacの間でのみ送受信されます。接続は暗号化されます（TLS 1.3）。</li>
+        <li>当方はあなたのデータを収集しません。Twinpointにはアカウント、広告、解析はありません。</li>
+        <li>画面、音、キー入力、クリップボード、ビデオ、音声は、あなたのデバイスとMacの間でのみ送受信されます。接続は暗号化されます（TLS 1.3）。</li>
+        <li>外出先からのアクセスには当方のサーバを使います。サーバはデバイス同士が見つけ合うのを助け、サブスクリプションを確認します。何も保存しません。</li>
         <li>Twinpointは画面、ビデオ、音、キー入力を記録しません。</li>
       </ul>
     </section>
@@ -74,6 +76,17 @@
       <p>ビデオと音声は、通話アプリなど、あなたがMacで選んだアプリが受け取ります。そのアプリには独自のポリシーが適用されます。</p>
     </section>
     <section id="s3">
+      <h2>外出先からの<wbr>アクセス</h2>
+      <p>この機能は、Macでオンにするまでオフのままです。サーバはCloudflare社の環境で動作します。</p>
+      <ul>
+        <li><strong>デバイスのアドレス。</strong>デバイスとMacは、サーバを通じてネットワークアドレスを交換します。このメッセージは暗号化されており、サーバは読み取れません。</li>
+        <li><strong>IPアドレス。</strong>サーバと、デバイスに外部アドレスを知らせるCloudflareのサービスは、IPアドレスと接続時刻を確認できます。当方は記録を残しません。</li>
+        <li><strong>サブスクリプション。</strong>デバイスはAppleの署名が付いた購入証明を送信します。サーバは署名、サブスクリプション、有効期限を確認し、証明を保存しません。</li>
+        <li><strong>支払い。</strong>お支払いはAppleが受け付けます。当方がカード情報や購入者の名前を受け取ることはありません。</li>
+        <li><strong>アクセスキー。</strong>デバイスのキーチェーン（Keychain）に保存されます。「登録解除」を選ぶと、Macと一緒に削除されます。</li>
+      </ul>
+    </section>
+    <section id="s4">
       <h2>アクセス権</h2>
       <ul>
         <li><strong>ローカルネットワーク：</strong>Macを見つけて接続します。</li>
@@ -85,7 +98,7 @@
         <li><strong>Macのクリップボード（任意）：</strong>コピーした内容をデバイスに送信します。</li>
       </ul>
     </section>
-    <section id="s4">
+    <section id="s5">
       <h2>デバイスに<wbr>保存される<wbr>データ</h2>
       <ul>
         <li>デバイスの鍵と、ペアリングしたデバイスのリスト。キーチェーン（Keychain）に保存され、同期されません。</li>
@@ -94,7 +107,7 @@
       </ul>
       <p>Macはローカルネットワークで自分の名前と鍵のフィンガープリントを知らせます。これがないと、デバイスはMacを見つけられません。</p>
     </section>
-    <section id="s5">
+    <section id="s6">
       <h2>データを<wbr>削除する<wbr>方法</h2>
       <ul>
         <li>アプリでMacの「登録解除」を選びます。TwinpointはそのMacを、カメラとマイクへの同意とともにリストから削除します。</li>
@@ -102,11 +115,11 @@
         <li>アプリを削除します。iOSとmacOSは、デバイスの鍵をキーチェーンに残すことがあります。</li>
       </ul>
     </section>
-    <section id="s6">
+    <section id="s7">
       <h2>クラッシュ<wbr>レポート</h2>
       <p>Appleがデベロッパとデータを共有することを許可している場合、Appleが当方にクラッシュレポートを提供することがあります。画面、ビデオ、音の内容は含まれません。</p>
     </section>
-    <section id="s7">
+    <section id="s8">
       <h2>変更と連絡先</h2>
       <p>このポリシーの新しい版は、新しい日付とともにこのページに掲載されます。ご質問：<a href="mailto:madiyar.orazaly@gmail.com">madiyar.orazaly@gmail.com</a></p>
     </section>

@@ -43,23 +43,25 @@
   <nav class="toc" aria-label="Inhalt">
     <a href="#s1">Kurzfassung</a>
     <a href="#s2">Daten zwischen Gerät und Mac</a>
-    <a href="#s3">Berechtigungen</a>
-    <a href="#s4">Daten auf deinen Geräten</a>
-    <a href="#s5">So löschst du die Daten</a>
-    <a href="#s6">Absturzberichte</a>
-    <a href="#s7">Änderungen und Kontakt</a>
+    <a href="#s3">Zugriff von unterwegs</a>
+    <a href="#s4">Berechtigungen</a>
+    <a href="#s5">Daten auf deinen Geräten</a>
+    <a href="#s6">So löschst du die Daten</a>
+    <a href="#s7">Absturzberichte</a>
+    <a href="#s8">Änderungen und Kontakt</a>
   </nav>
 
   <article class="prose">
     <h1 class="display-s">Datenschutzerklärung von Twinpoint</h1>
-    <p class="meta">Datum: 27. Dezember 2026</p>
+    <p class="meta">Datum: 30. Dezember 2026</p>
     <p>Twinpoint steuert deinen Mac mit einem iPhone oder iPad. Diese Erklärung gilt für die App für iPhone und iPad und für die App Twinpoint für den Mac.
 </p>
     <section id="s1">
       <h2>Kurzfassung</h2>
       <ul>
-        <li>Wir erfassen deine Daten nicht. Twinpoint hat keine Server von uns, keine Konten, keine Werbung und keine Analyse.</li>
-        <li>Die Daten gehen nur zwischen deinem Gerät und deinem Mac durch das lokale Netzwerk. Die Verbindung ist verschlüsselt (TLS 1.3).</li>
+        <li>Wir erfassen deine Daten nicht. Twinpoint hat keine Konten, keine Werbung und keine Analyse.</li>
+        <li>Bildschirm, Ton, Tasten, Zwischenablage, Video und Stimme gehen nur zwischen deinem Gerät und deinem Mac hin und her. Die Verbindung ist verschlüsselt (TLS 1.3).</li>
+        <li>Für den Zugriff von unterwegs gibt es einen Server von uns. Er hilft den Geräten, einander zu finden, und prüft das Abo. Er speichert nichts.</li>
         <li>Twinpoint zeichnet weder Bildschirm noch Video, Ton oder Tasten auf.</li>
       </ul>
     </section>
@@ -74,6 +76,17 @@
       <p>Video und Stimme erhält die App, die du auf dem Mac auswählst, zum Beispiel eine Anruf-App. Für sie gilt ihre eigene Datenschutzerklärung.</p>
     </section>
     <section id="s3">
+      <h2>Zugriff von unterwegs</h2>
+      <p>Diese Funktion ist aus, bis du sie auf dem Mac aktivierst. Der Server läuft bei der Firma Cloudflare.</p>
+      <ul>
+        <li><strong>Adressen der Geräte.</strong> Gerät und Mac tauschen über den Server ihre Netzwerkadressen aus. Diese Nachrichten sind verschlüsselt, und der Server kann sie nicht lesen.</li>
+        <li><strong>IP-Adresse.</strong> Der Server und der Dienst von Cloudflare, der dem Gerät seine externe Adresse mitteilt, sehen die IP-Adresse und die Zeit der Verbindung. Wir führen kein Protokoll.</li>
+        <li><strong>Abo.</strong> Das Gerät sendet den Kaufnachweis mit der Signatur von Apple. Der Server prüft Signatur, Abo und Ablaufdatum und speichert den Nachweis nicht.</li>
+        <li><strong>Zahlung.</strong> Die Zahlung nimmt Apple entgegen. Kartendaten und den Namen des Käufers erhalten wir nicht.</li>
+        <li><strong>Zugriffsschlüssel.</strong> Er liegt im Schlüsselbund (Keychain) deines Geräts. „Entfernen“ löscht ihn zusammen mit dem Mac.</li>
+      </ul>
+    </section>
+    <section id="s4">
       <h2>Berechtigungen</h2>
       <ul>
         <li><strong>Lokales Netzwerk:</strong> deinen Mac finden und sich mit ihm verbinden.</li>
@@ -85,7 +98,7 @@
         <li><strong>Zwischenablage auf dem Mac (optional):</strong> Kopiertes an das Gerät senden.</li>
       </ul>
     </section>
-    <section id="s4">
+    <section id="s5">
       <h2>Daten auf deinen Geräten</h2>
       <ul>
         <li>Der Schlüssel des Geräts und die Liste der gekoppelten Geräte. Sie liegen im Schlüsselbund (Keychain) und werden nicht synchronisiert.</li>
@@ -94,7 +107,7 @@
       </ul>
       <p>Der Mac teilt im lokalen Netzwerk seinen Namen und den Fingerabdruck seines Schlüssels mit. Ohne das kann das Gerät ihn nicht finden.</p>
     </section>
-    <section id="s5">
+    <section id="s6">
       <h2>So löschst du die Daten</h2>
       <ul>
         <li>Wähle in der App bei einem Mac „Entfernen“. Twinpoint löscht ihn aus der Liste, zusammen mit der Zustimmung zu Kamera und Mikrofon.</li>
@@ -102,11 +115,11 @@
         <li>Lösche die App. iOS und macOS können den Schlüssel des Geräts im Schlüsselbund behalten.</li>
       </ul>
     </section>
-    <section id="s6">
+    <section id="s7">
       <h2>Absturzberichte</h2>
       <p>Wenn du Apple erlaubt hast, Daten mit Entwicklern zu teilen, kann Apple uns Absturzberichte zeigen. Sie enthalten weder Bildschirm noch Video oder Ton.</p>
     </section>
-    <section id="s7">
+    <section id="s8">
       <h2>Änderungen und Kontakt</h2>
       <p>Eine neue Version dieser Erklärung erscheint auf dieser Seite mit neuem Datum. Fragen: <a href="mailto:madiyar.orazaly@gmail.com">madiyar.orazaly@gmail.com</a>.</p>
     </section>

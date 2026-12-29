@@ -43,23 +43,25 @@
   <nav class="toc" aria-label="목차">
     <a href="#s1">요약</a>
     <a href="#s2">기기와 Mac 사이의 데이터</a>
-    <a href="#s3">권한</a>
-    <a href="#s4">기기에 저장되는 데이터</a>
-    <a href="#s5">데이터를 삭제하는 방법</a>
-    <a href="#s6">충돌 보고서</a>
-    <a href="#s7">변경 및 연락처</a>
+    <a href="#s3">외부에서 접속</a>
+    <a href="#s4">권한</a>
+    <a href="#s5">기기에 저장되는 데이터</a>
+    <a href="#s6">데이터를 삭제하는 방법</a>
+    <a href="#s7">충돌 보고서</a>
+    <a href="#s8">변경 및 연락처</a>
   </nav>
 
   <article class="prose">
     <h1 class="display-s">Twinpoint 개인정보 처리방침</h1>
-    <p class="meta">날짜: 2026년 12월 27일</p>
+    <p class="meta">날짜: 2026년 12월 30일</p>
     <p>Twinpoint는 iPhone 또는 iPad로 Mac을 제어합니다. 이 방침은 iPhone 및 iPad용 앱과 Mac용 Twinpoint 앱에 적용됩니다.
 </p>
     <section id="s1">
       <h2>요약</h2>
       <ul>
-        <li>저희는 사용자의 데이터를 수집하지 않습니다. Twinpoint에는 자체 서버, 계정, 광고, 분석이 없습니다.</li>
-        <li>데이터는 로컬 네트워크를 통해 사용자의 기기와 Mac 사이에서만 전달됩니다. 연결은 암호화됩니다(TLS 1.3).</li>
+        <li>저희는 사용자의 데이터를 수집하지 않습니다. Twinpoint에는 계정, 광고, 분석이 없습니다.</li>
+        <li>화면, 소리, 키 입력, 클립보드, 비디오, 음성은 사용자의 기기와 Mac 사이에서만 오갑니다. 연결은 암호화됩니다(TLS 1.3).</li>
+        <li>외부에서 접속할 때는 저희 서버를 사용합니다. 서버는 기기들이 서로를 찾도록 돕고 구독을 확인합니다. 아무것도 저장하지 않습니다.</li>
         <li>Twinpoint는 화면, 비디오, 소리, 키 입력을 기록하지 않습니다.</li>
       </ul>
     </section>
@@ -74,6 +76,17 @@
       <p>비디오와 음성은 통화 앱처럼 사용자가 Mac에서 선택한 앱이 받습니다. 그 앱에는 해당 앱의 방침이 적용됩니다.</p>
     </section>
     <section id="s3">
+      <h2>외부에서 접속</h2>
+      <p>이 기능은 Mac에서 켜기 전까지 꺼져 있습니다. 서버는 Cloudflare사에서 운영됩니다.</p>
+      <ul>
+        <li><strong>기기 주소.</strong> 기기와 Mac은 서버를 통해 네트워크 주소를 교환합니다. 이 메시지는 암호화되어 있어 서버가 읽을 수 없습니다.</li>
+        <li><strong>IP 주소.</strong> 서버와 기기에 외부 주소를 알려 주는 Cloudflare 서비스는 IP 주소와 연결 시간을 볼 수 있습니다. 저희는 기록을 남기지 않습니다.</li>
+        <li><strong>구독.</strong> 기기는 Apple이 서명한 구매 증명을 보냅니다. 서버는 서명, 구독, 만료일을 확인하며 증명을 저장하지 않습니다.</li>
+        <li><strong>결제.</strong> 결제는 Apple이 받습니다. 저희는 카드 정보나 구매자의 이름을 받지 않습니다.</li>
+        <li><strong>접속 키.</strong> 사용자 기기의 키체인(Keychain)에 저장됩니다. ‘지우기’를 선택하면 Mac과 함께 삭제됩니다.</li>
+      </ul>
+    </section>
+    <section id="s4">
       <h2>권한</h2>
       <ul>
         <li><strong>로컬 네트워크:</strong> Mac을 찾아 연결합니다.</li>
@@ -85,7 +98,7 @@
         <li><strong>Mac의 클립보드(선택 사항):</strong> 복사한 내용을 기기로 보냅니다.</li>
       </ul>
     </section>
-    <section id="s4">
+    <section id="s5">
       <h2>기기에 저장되는 데이터</h2>
       <ul>
         <li>기기의 키와 페어링된 기기 목록. 키체인(Keychain)에 저장되며 동기화되지 않습니다.</li>
@@ -94,7 +107,7 @@
       </ul>
       <p>Mac은 로컬 네트워크에 자신의 이름과 키의 지문을 알립니다. 이것이 없으면 기기가 Mac을 찾을 수 없습니다.</p>
     </section>
-    <section id="s5">
+    <section id="s6">
       <h2>데이터를 삭제하는 방법</h2>
       <ul>
         <li>앱에서 Mac의 ‘지우기’를 선택하세요. Twinpoint가 카메라 및 마이크 동의와 함께 Mac을 목록에서 제거합니다.</li>
@@ -102,11 +115,11 @@
         <li>앱을 삭제하세요. iOS와 macOS는 기기의 키를 키체인에 남겨 둘 수 있습니다.</li>
       </ul>
     </section>
-    <section id="s6">
+    <section id="s7">
       <h2>충돌 보고서</h2>
       <p>Apple이 개발자와 데이터를 공유하도록 허용한 경우 Apple이 저희에게 충돌 보고서를 보여 줄 수 있습니다. 보고서에는 화면, 비디오, 소리가 포함되지 않습니다.</p>
     </section>
-    <section id="s7">
+    <section id="s8">
       <h2>변경 및 연락처</h2>
       <p>이 방침의 새 버전은 새 날짜와 함께 이 페이지에 게시됩니다. 문의: <a href="mailto:madiyar.orazaly@gmail.com">madiyar.orazaly@gmail.com</a></p>
     </section>
