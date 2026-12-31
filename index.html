@@ -15,12 +15,13 @@
 <link rel="alternate" hreflang="zh-Hans" href="https://twinpoint.dev/zh-Hans/">
 <link rel="alternate" hreflang="ja" href="https://twinpoint.dev/ja/">
 <link rel="alternate" hreflang="ko" href="https://twinpoint.dev/ko/">
+<link rel="alternate" hreflang="kk" href="https://twinpoint.dev/kk/">
 <link rel="alternate" hreflang="x-default" href="https://twinpoint.dev/">
 <link rel="icon" href="img/icon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="site.css">
 <script>
 // Opens the page in the first language of the browser that the site has.
-const folders = ["ru", "en", "es", "de", "fr", "pt-BR", "zh-Hans", "ja", "ko"];
+const folders = ["ru", "en", "es", "de", "fr", "pt-BR", "zh-Hans", "ja", "ko", "kk"];
 const codes = (navigator.languages || [navigator.language]).map((tag) => tag.split("-")[0].toLowerCase());
 const folder = codes.map((code) => folders.find((name) => name.split("-")[0] === code)).find(Boolean) || "en";
 location.replace(`${folder}/${location.hash}`);
@@ -40,6 +41,7 @@ location.replace(`${folder}/${location.hash}`);
       <li><a href="zh-Hans/index.html" hreflang="zh-Hans" lang="zh-Hans">简体中文</a></li>
       <li><a href="ja/index.html" hreflang="ja" lang="ja">日本語</a></li>
       <li><a href="ko/index.html" hreflang="ko" lang="ko">한국어</a></li>
+      <li><a href="kk/index.html" hreflang="kk" lang="kk">Қазақша</a></li>
   </ul>
 </main>
 </body>
